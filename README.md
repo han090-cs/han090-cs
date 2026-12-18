@@ -23,7 +23,7 @@ Data science and machine learning, built into tools people can open and use — 
 
 <div align="center">
 
-<a href="https://crownmate-data.vercel.app"><img src="assets/chess.svg" alt="Crownmate — play live" width="640"/></a>
+<a href="https://crownmate-data.vercel.app"><img src="assets/chess.svg?v=2" alt="Crownmate — play live" width="640"/></a>
 
 </div>
 
