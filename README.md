@@ -27,9 +27,12 @@ Data science and machine learning, built into tools people can open and use — 
 
 ## Data analysis
 
-- **CDC YRBS 2023 EDA** — adolescent social media, sleep and mental health; 20,103 students.
-- **Global AI Jobs 2026** — exploratory analysis of 5,000 job records.
-- **Myanmar comment emotion dataset** — 54,857 comments collected and labelled for emotion analysis.
+Full reports: [data-analysis-reports](https://github.com/han090-cs/data-analysis-reports)
+
+- **Students' AI usage and academic performance** — AI use and score gains in 100 students. [Report](https://github.com/han090-cs/data-analysis-reports/tree/main/students-ai-usage)
+- **CDC YRBS 2023 EDA** — adolescent social media, sleep and mental health; 20,103 students. [Report](https://github.com/han090-cs/data-analysis-reports/tree/main/cdc-yrbs-2023-eda)
+- **Global AI Jobs 2026** — exploratory analysis of 5,000 job records. [Report](https://github.com/han090-cs/data-analysis-reports/tree/main/global-ai-jobs-2026)
+- **Myanmar comment emotion dataset** — 54,857 comments collected and labelled for emotion analysis. [Report](https://github.com/han090-cs/data-analysis-reports/tree/main/myanmar-comment-emotion)
 
 ## More projects
 
