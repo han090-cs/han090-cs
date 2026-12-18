@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Han Sis — Data Science & Machine Learning" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-han090--cs.github.io-e4571e?style=for-the-badge&labelColor=3a332c)](https://han090-cs.github.io/) [![Email](https://img.shields.io/badge/Email-hansis0070%40gmail.com-2f7d5b?style=for-the-badge&labelColor=3a332c)](mailto:hansis0070@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-han090--cs.github.io-4f6358?style=for-the-badge&labelColor=354f52)](https://han090-cs.github.io/) [![Email](https://img.shields.io/badge/Email-hansis0070%40gmail.com-2f7d5b?style=for-the-badge&labelColor=354f52)](mailto:hansis0070@gmail.com)
 
 </div>
 
