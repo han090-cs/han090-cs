@@ -1,16 +1,49 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**han090-cs/han090-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/header.svg" alt="Han Sis — Data Science & Machine Learning" width="100%"/>
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/Portfolio-han090--cs.github.io-e4571e?style=flat-square)](https://han090-cs.github.io/)
+[![Email](https://img.shields.io/badge/Email-hansis0070%40gmail.com-171310?style=flat-square)](mailto:hansis0070@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+Data science and machine learning, built into tools people can open and use — weather and early-warning for farmers, a free comic reader, a chess trainer, and data analysis on real datasets.
+
+## Live now
+
+| Project | What it is | Live |
+|---|---|---|
+| **SafeGuard Myanmar** | Weather, flood and crop guidance for farmers | [safeguard-myanmar.vercel.app](https://safeguard-myanmar.vercel.app) |
+| **HanComics** | Free comic reader, 363 series catalogued | [hancomics.vercel.app](https://hancomics.vercel.app) |
+| **Crownmate** | Chess vs Stockfish with an offline Coach and blunder drills | [crownmate-data.vercel.app](https://crownmate-data.vercel.app) |
+| **Letting Go** | A small web app for letting go | [letting-go-five.vercel.app](https://letting-go-five.vercel.app) |
+| **Kyallan** | Web app, live on Vercel | [kyallan.vercel.app](https://kyallan.vercel.app) |
+
+<div align="center">
+
+<a href="https://crownmate-data.vercel.app"><img src="assets/chess.svg" alt="Crownmate — play live" width="640"/></a>
+
+</div>
+
+## Data analysis
+
+- **CDC YRBS 2023 EDA** — adolescent social media, sleep and mental health; 20,103 students.
+- **Global AI Jobs 2026** — exploratory analysis of 5,000 job records.
+- **Myanmar comment emotion dataset** — 54,857 comments collected and labelled for emotion analysis.
+
+## More projects
+
+- **SafeGuard Myanmar — Android** — Flutter companion app.
+- **Skylark Weather** — TypeScript weather app.
+- **Minimart Analytics** — sales analytics dashboard.
+
+<div align="center">
+
+<img src="assets/stack.svg" alt="Language stack by bytes across public repos" width="640"/>
+
+</div>
+
+## Contact
+
+- Portfolio: [han090-cs.github.io](https://han090-cs.github.io/)
+- Email: [hansis0070@gmail.com](mailto:hansis0070@gmail.com)
