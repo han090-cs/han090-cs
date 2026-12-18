@@ -15,7 +15,7 @@ Hi, I'm Han Sis. I study data science and build Burmese-first web tools — a we
 - **HanComics** — Free comic reader, 363 series catalogued  
   [hancomics.vercel.app](https://hancomics.vercel.app)
 - **Crownmate** — Chess vs Stockfish with an offline Coach and blunder drills  
-  [crownmate-data.vercel.app](https://crownmate-data.vercel.app)
+  [crownmate-data.vercel.app](https://crownmate-data.vercel.app) · [GitHub](https://github.com/han090-cs/crownmate)
 - **Letting Go** — Type a heavy thought, watch it dissolve; offline, nothing leaves the device  
   [letting-go-five.vercel.app](https://letting-go-five.vercel.app)
 - **Kyallan** — Burmese-language site about the stars  
