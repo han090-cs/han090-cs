@@ -2,8 +2,7 @@
 
 <img src="assets/header.svg" alt="Han Sis — Data Science & Machine Learning" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-han090--cs.github.io-e4571e?style=flat-square)](https://han090-cs.github.io/)
-[![Email](https://img.shields.io/badge/Email-hansis0070%40gmail.com-171310?style=flat-square)](mailto:hansis0070@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-han090--cs.github.io-e4571e?style=for-the-badge&labelColor=3a332c)](https://han090-cs.github.io/) [![Email](https://img.shields.io/badge/Email-hansis0070%40gmail.com-2f7d5b?style=for-the-badge&labelColor=3a332c)](mailto:hansis0070@gmail.com)
 
 </div>
 
@@ -11,13 +10,16 @@ Data science and machine learning, built into tools people can open and use — 
 
 ## Live now
 
-| Project | What it is | Live |
-|---|---|---|
-| **SafeGuard Myanmar** | Weather, flood and crop guidance for farmers | [safeguard-myanmar.vercel.app](https://safeguard-myanmar.vercel.app) |
-| **HanComics** | Free comic reader, 363 series catalogued | [hancomics.vercel.app](https://hancomics.vercel.app) |
-| **Crownmate** | Chess vs Stockfish with an offline Coach and blunder drills | [crownmate-data.vercel.app](https://crownmate-data.vercel.app) |
-| **Letting Go** | A small web app for letting go | [letting-go-five.vercel.app](https://letting-go-five.vercel.app) |
-| **Kyallan** | Web app, live on Vercel | [kyallan.vercel.app](https://kyallan.vercel.app) |
+- **SafeGuard Myanmar** — Weather, flood and crop guidance for farmers  
+  [safeguard-myanmar.vercel.app](https://safeguard-myanmar.vercel.app)
+- **HanComics** — Free comic reader, 363 series catalogued  
+  [hancomics.vercel.app](https://hancomics.vercel.app)
+- **Crownmate** — Chess vs Stockfish with an offline Coach and blunder drills  
+  [crownmate-data.vercel.app](https://crownmate-data.vercel.app)
+- **Letting Go** — A small web app for letting go  
+  [letting-go-five.vercel.app](https://letting-go-five.vercel.app)
+- **Kyallan** — Web app, live on Vercel  
+  [kyallan.vercel.app](https://kyallan.vercel.app)
 
 <div align="center">
 
