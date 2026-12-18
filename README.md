@@ -6,7 +6,7 @@
 
 </div>
 
-Data science and machine learning, built into tools people can open and use — weather and early-warning for farmers, a free comic reader, a chess trainer, and data analysis on real datasets.
+Hi, I'm Han Sis. I study data science and build Burmese-first web tools — a weather site for farmers, a free comic reader I translate myself, a chess trainer. I also do data analysis; the reports are linked below.
 
 ## Live now
 
