@@ -16,14 +16,14 @@ Data science and machine learning, built into tools people can open and use — 
   [hancomics.vercel.app](https://hancomics.vercel.app)
 - **Crownmate** — Chess vs Stockfish with an offline Coach and blunder drills  
   [crownmate-data.vercel.app](https://crownmate-data.vercel.app)
-- **Letting Go** — A small web app for letting go  
+- **Letting Go** — Type a heavy thought, watch it dissolve; offline, nothing leaves the device  
   [letting-go-five.vercel.app](https://letting-go-five.vercel.app)
-- **Kyallan** — Web app, live on Vercel  
+- **Kyallan** — Burmese-language site about the stars  
   [kyallan.vercel.app](https://kyallan.vercel.app)
 
 <div align="center">
 
-<a href="https://crownmate-data.vercel.app"><img src="assets/chess.svg?v=2" alt="Crownmate — play live" width="640"/></a>
+<a href="https://crownmate-data.vercel.app"><img src="assets/chess-card.svg" alt="Crownmate — play live" width="800"/></a>
 
 </div>
 
@@ -38,9 +38,9 @@ Full reports: [data-analysis-reports](https://github.com/han090-cs/data-analysis
 
 ## More projects
 
-- **SafeGuard Myanmar — Android** — Flutter companion app.
-- **Skylark Weather** — TypeScript weather app.
-- **Minimart Analytics** — sales analytics dashboard.
+- **SafeGuard Myanmar — Android** — Flutter companion app. [GitHub](https://github.com/han090-cs/safeguard-myanmar-android)
+- **Skylark Weather** — TypeScript weather dashboard. [GitHub](https://github.com/han090-cs/skylark-weather)
+- **Minimart Analytics** — Point-of-sale and retail analytics. [GitHub](https://github.com/han090-cs/mandalay-minimart)
 
 <div align="center">
 
